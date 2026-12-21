@@ -16,3 +16,15 @@ for(let test of tests)
 {
     console.log(test);            //of operator is used instead of for loop
 }
+
+//=======================================================
+
+let scores = [45,88,62,91,44,72];
+
+console.log(scores);
+
+let grades = scores.map(p => p>58 ? "Pass" : "Fail");
+console.log(grades);
+
+//=======================================================4
+
