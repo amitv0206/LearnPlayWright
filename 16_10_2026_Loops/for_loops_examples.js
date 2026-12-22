@@ -1,5 +1,3 @@
-//for loop is used when we are aware about iterations
-
 for(let amit =0;amit <9;amit ++)
 {
     console.log(amit)
@@ -33,4 +31,3 @@ for(let i=0; i<18;i++)
         console.log("No gift")
     }
 }
-//==============================================================
